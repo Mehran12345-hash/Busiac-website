@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f1f5f9"/>
+      <stop offset="1" stop-color="#e5e7eb"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.1"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <!-- Subtle Grid Canvas -->
+  <g stroke="#d1d5db" stroke-opacity="0.55" stroke-width="1">
+    <line x1="0" y1="135" x2="1200" y2="135"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="405" x2="1200" y2="405"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="240" y1="0" x2="240" y2="675"/>
+    <line x1="480" y1="0" x2="480" y2="675"/>
+    <line x1="720" y1="0" x2="720" y2="675"/>
+    <line x1="960" y1="0" x2="960" y2="675"/>
+  </g>
+  <!-- Connector Flow Lines -->
+  <path d="M360 220 C420 220 420 220 475 220" stroke="#3b82f6" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M725 220 C785 220 785 315 840 315" stroke="#3b82f6" stroke-width="3"/>
+  <path d="M725 450 C785 450 785 355 840 355" stroke="#3b82f6" stroke-width="3" stroke-opacity="0.5"/>
+  <!-- Wireframe Screen 1: Discovery -->
+  <g filter="url(#shadow)">
+    <rect x="110" y="105" width="250" height="320" rx="16" fill="#ffffff" stroke="#d1d5db" stroke-width="1.5"/>
+    <rect x="134" y="132" width="90" height="12" rx="6" fill="#3b82f6" fill-opacity="0.5"/>
+    <rect x="134" y="160" width="202" height="84" rx="10" fill="#f8fafc" stroke="#e5e7eb" stroke-dasharray="5 5"/>
+    <line x1="134" y1="160" x2="336" y2="244" stroke="#e5e7eb"/>
+    <line x1="336" y1="160" x2="134" y2="244" stroke="#e5e7eb"/>
+    <rect x="134" y="264" width="202" height="14" rx="7" fill="#111827"/>
+    <rect x="134" y="290" width="160" height="10" rx="5" fill="#9ca3af"/>
+    <rect x="134" y="312" width="180" height="10" rx="5" fill="#d1d5db"/>
+    <rect x="134" y="352" width="202" height="44" rx="10" fill="#0f172a"/>
+  </g>
+  <!-- Wireframe Screen 2: Journey Flow -->
+  <g filter="url(#shadow)">
+    <rect x="475" y="105" width="250" height="465" rx="16" fill="#ffffff" stroke="#3b82f6" stroke-opacity="0.45" stroke-width="2"/>
+    <rect x="499" y="132" width="110" height="12" rx="6" fill="#111827"/>
+    <rect x="499" y="164" width="202" height="64" rx="10" fill="#3b82f6" fill-opacity="0.1" stroke="#3b82f6" stroke-opacity="0.35"/>
+    <circle cx="527" cy="196" r="14" fill="#3b82f6" fill-opacity="0.6"/>
+    <rect x="553" y="186" width="120" height="10" rx="5" fill="#111827"/>
+    <rect x="553" y="204" width="90" height="8" rx="4" fill="#64748b"/>
+    <rect x="499" y="246" width="202" height="64" rx="10" fill="#f8fafc" stroke="#e5e7eb"/>
+    <rect x="499" y="328" width="202" height="64" rx="10" fill="#f8fafc" stroke="#e5e7eb"/>
+    <rect x="499" y="410" width="202" height="64" rx="10" fill="#f8fafc" stroke="#e5e7eb"/>
+    <rect x="499" y="494" width="202" height="46" rx="10" fill="#3b82f6" fill-opacity="0.8"/>
+  </g>
+  <!-- High-Fidelity Prototype Frame 3 -->
+  <g filter="url(#shadow)">
+    <rect x="840" y="145" width="250" height="390" rx="20" fill="#0f172a"/>
+    <rect x="866" y="176" width="198" height="118" rx="12" fill="#1e293b" stroke="#3b82f6" stroke-opacity="0.4"/>
+    <circle cx="910" cy="235" r="24" fill="#3b82f6" fill-opacity="0.35"/>
+    <rect x="948" y="220" width="94" height="12" rx="6" fill="#ffffff"/>
+    <rect x="948" y="242" width="72" height="8" rx="4" fill="#94a3b8"/>
+    <rect x="866" y="314" width="92" height="84" rx="10" fill="#1e293b"/>
+    <rect x="972" y="314" width="92" height="84" rx="10" fill="#1e293b"/>
+    <rect x="866" y="416" width="198" height="88" rx="12" fill="#3b82f6" fill-opacity="0.22" stroke="#3b82f6" stroke-opacity="0.4"/>
+  </g>
+</svg>
